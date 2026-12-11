@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Social Streamer — Returning to app</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{font-family:system-ui,Arial,sans-serif;text-align:center;margin:60px 20px;color:#222}</style>
+</head>
+<body>
+<p>Login complete. Returning to Social Streamer…</p>
+<p><a id="open" href="#">Tap here if the app does not open automatically</a></p>
+<script>
+(function(){
+  var target = 'socialstreamer://oauth/facebook' + (window.location.hash || '') + (window.location.search || '');
+  var a = document.getElementById('open');
+  a.href = target;
+  window.location.replace(target);
+})();
+</script>
+</body>
+</html>
